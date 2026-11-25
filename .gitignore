@@ -1,0 +1,32 @@
+__pycache__/
+*.pyc
+.venv/
+calculadora/db/
+*.log
+
+# Artefatos gerados pelo empacotamento
+/dist/
+/build/
+/runtime/
+**/target/
+
+# Documentos e exportações locais
+/documentos/
+/exportacoes/
+/*.xml
+/*.pdf
+/*.csv
+/*.xls
+/*.xlsx
+memoria-calculo*.json
+
+# Credenciais e certificados locais
+.env
+.env.*
+credentials.json
+secrets.json
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
